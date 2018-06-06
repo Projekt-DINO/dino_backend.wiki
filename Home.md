@@ -1,6 +1,6 @@
 Welcome to the dino_backend wiki!
 
-[Kosten](DynamoDB Kosten)
+## DynamoDB
 
 [Kosten](https://github.com/Projekt-DINO/dino_backend/wiki/DynamoDB-Kosten)
 
